@@ -1,6 +1,8 @@
 ## HoOoOOOOO
 
-<img src="assets/waffle.jpg" alt="Описание картинки" width="400" />
+<p align="center">
+  <img src="waffle.jpg" width="100%" />
+</p>
 
 - AKA: waflle \ too \ artemiy
 - Languages: rus \ eng \ ger
