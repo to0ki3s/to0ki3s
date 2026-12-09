@@ -23,6 +23,7 @@
   <code>vash the stampede</code><br />
   <code>deadpool</code><br />
   <code>varka</code><br />
+  <code>dante sparda</code><br />
   <code>artemy burakh</code>
 </details>
 
