@@ -1,7 +1,7 @@
-<img src="https://github.com/user-attachments/assets/b183f5fb-55e7-4d96-8d71-ba6a3d036650" align="right" width="500" />
+<img src="https://github.com/user-attachments/assets/b183f5fb-55e7-4d96-8d71-ba6a3d036650" align="right" width="380" />
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E9336C&center=true&vCenter=true&width=435&lines=Hier+gibt+es+nichts+Interessantes" alt="Hier gibt es nichts Interessantes" />
+<div>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E9336C&vCenter=true&width=540&lines=Hier+gibt+es+nichts+Interessantes" alt="Hier gibt es nichts Interessantes" />
   <hr />
   <div align="right">
     <h3>
@@ -18,4 +18,4 @@
   <h3><a href="https://t.me/to0oo_ki3s"><code>to0oo_ki3s</code></a></h3>
 </details>
 
-<br clear="right" /> 
+<br clear="right" />
