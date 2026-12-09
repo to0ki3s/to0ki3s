@@ -1,6 +1,6 @@
 ## HoOoOOOOO
 
-![Описание](waffle.png)
+
 
 - **AKA:** waflle \ too \ artemiy
 - **Languages:** rus \ eng \ ger
