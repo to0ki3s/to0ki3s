@@ -26,5 +26,18 @@
   <code>dante sparda</code><br />
   <code>artemy burakh</code>
 </details>
+<details>
+  <summary><code><strong>games</strong></code></summary>
+  <code>cry of fear</code><br />
+  <code>devil may cry</code><br />
+  <code>the witcher</code><br />
+  <code>genshin impact</code><br />
+  <code>honkai: star rail</code><br />
+  <code>silent hill</code><br />
+  <code>metal gear</code><br />
+  <code>red dead redemption</code><br />
+  <code>resident evil</code><br />
+  <code>pathologic</code>
+</details>
 
 <br clear="right" />
