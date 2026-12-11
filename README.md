@@ -10,7 +10,7 @@
       <img src="https://img.shields.io/badge/rus%20%7C%20eng%20%7C%20ger-1f2428?style=flat-square" height="25" alt="rus | eng | ger" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br />
       <code>♡ so anxious ♡</code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br />
       <code>i love video games & waffles & horses</code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br /><br />
-      <code>my sweet, wonderful, best, beloved Mart ♡— </code><a href="https://github.com/thatappledude"><code>@thatappledude</code></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <code>my sweet, wonderful, best, beloved friend Mart ♡— </code><a href="https://github.com/thatappledude"><code>@thatappledude</code></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     </h3>
   </div>
 </div>
